@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop product system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+    <h2>Shop product system</h2>
+
+    <form action="crud.php" method="post">
+        <label for="id">Product ID</label>
+        <input type="number" name="id" id="id">
+
+        <label for="name">Product Name</label>
+        <input type="text" name="name" id="name" required>
+
+        <label for="category">Category</label>
+        <input type="text" name="category" id="category">
+
+        <label for="price">Price</label>
+        <input type="number" name="price" id="price" step="0.01" required>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" name="quantity" id="quantity" required>
+
+        <div class="buttons">
+            <button type="submit" name="action" value="createproduct">Insert</button>
+            <button type="submit" name="action" value="updateproduct">Update</button>
+            <button type="submit" name="action" value="deleteproduct" class="delete" formnovalidate>Delete</button>
+
+            <button type="submit" name="action" value="readone" class="gray" formnovalidate>Find</button>
+            <button type="submit" name="action" value="readname" class="gray" formnovalidate>Find by name</button>
+            <button type="submit" name="action" value="readall" class="gray" formnovalidate>Read all</button>
+
+            <button type="submit" name="action" value="sellproduct" class="half" formnovalidate>Sell</button>
+            <button type="submit" name="action" value="report" class="half" formnovalidate>Report</button>
+        </div>
+    </form>
+
+    <h2>Products</h2>
+    <iframe src="table.php" title="Products table"></iframe>
+</div>
+</body>
+</html>

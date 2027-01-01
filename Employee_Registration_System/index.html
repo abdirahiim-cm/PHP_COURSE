@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eeeeee;
+            padding: 20px;
+        }
+
+        form {
+            background-color: white;
+            width: 600px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .field {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #174a7e;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<form action="process.php" method="POST"
+      enctype="multipart/form-data">
+
+    <h2>Employee Registration Form</h2>
+
+    <div class="field">
+        <label>Employee Full Name</label>
+        <input type="text" name="employee_name">
+    </div>
+
+    <div class="field">
+        <label>Employee ID</label>
+        <input type="text" name="employee_id">
+    </div>
+
+    <div class="field">
+        <label>Gender</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <div class="field">
+        <label>Department</label>
+        <select name="department">
+            <option value="">Select Department</option>
+            <option value="Human Resources">Human Resources</option>
+            <option value="Finance">Finance</option>
+            <option value="Information Technology">
+                Information Technology
+            </option>
+            <option value="Administration">Administration</option>
+        </select>
+    </div>
+
+    <div class="field">
+        <label>Employment Type</label>
+        <input type="radio" name="employment_type" value="Full-Time">
+        Full-Time
+
+        <input type="radio" name="employment_type" value="Part-Time">
+        Part-Time
+    </div>
+
+    <div class="field">
+        <label>Basic Salary</label>
+        <input type="number" name="basic_salary"
+               min="0.01" step="0.01">
+    </div>
+
+    <div class="field">
+        <label>Allowance</label>
+        <input type="number" name="allowance"
+               min="0" step="0.01" value="0">
+    </div>
+
+    <div class="field">
+        <label>Deduction</label>
+        <input type="number" name="deduction"
+               min="0" step="0.01" value="0">
+    </div>
+
+    <div class="field">
+        <label>Years of Service</label>
+        <input type="number" name="years_of_service"
+               min="0" step="1" value="0">
+    </div>
+
+    <div class="field">
+        <label>Employee Document</label>
+        <input type="file" name="employee_document">
+        <p>Maximum file size: 2 MB</p>
+    </div>
+
+    <button type="submit" name="submit" value="Submit">
+        Submit
+    </button>
+
+</form>
+
+</body>
+</html>
